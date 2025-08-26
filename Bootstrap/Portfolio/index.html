@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+
+ <!-- Navbar -->
+ <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="#about" class="nav-link active">About</a></li>
+          <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+ <!-- Hero Section -->
+  <section class="text-center p-5 bg-primary text-white">
+    <div class="container">
+      <h1 class="display-4">Hi, My Name is Donia</h1>
+      <h1 class="display-4">I'm a Cyber Security Engineer</h1>
+      <p class="lead">Cybersecurity Specialist | Networking | Frontend Developer</p>
+    </div>
+  </section>
+
+<!-- About -->
+<section id="about" class="container py-5">
+  <h2 class="text-center fw-bold mb-4">About</h2>
+  <div class="text-center">
+    <p class="fs-5 text-dark">I'm Donia Walid, a Cybersecurity Engineer.</p>
+    <p class="fs-5 text-dark">I am passionate about technology and network security.</p>
+    <p class="fs-5 text-dark">Currently learning web development and cybersecurity tools.</p>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="container py-5">
+  <h2 class="text-center mb-4">Projects</h2>
+  <div class="d-flex justify-content-center gap-4">
+    <!-- Project 1 -->
+    <div>
+      <input type="checkbox" class="btn-check" id="project1-btn" autocomplete="off" data-bs-toggle="collapse" data-bs-target="#project1">
+      <label class="btn btn-outline-primary" for="project1-btn">🚀 Project 1</label>
+      <div id="project1" class="collapse mt-3">
+        <div class="card card-body text-center shadow-sm border-0 rounded-3">
+          <p>This project demonstrates how to use the Fetch API in JavaScript to make basic GET requests.</p>
+          <a href="https://github.com/doniawalid347/test/tree/main/14-8" target="_blank" class="btn btn-outline-dark btn-sm rounded-pill">🔗 Link</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div>
+      <input type="checkbox" class="btn-check" id="project2-btn" autocomplete="off" data-bs-toggle="collapse" data-bs-target="#project2">
+      <label class="btn btn-outline-primary" for="project2-btn">🎵 Project 2</label>
+      <div id="project2" class="collapse mt-3">
+        <div class="card card-body text-center shadow-sm border-0 rounded-3">
+          <p>This project is a simple Drum Kit built with HTML, CSS, and JavaScript.</p>
+          <a href="https://github.com/doniawalid347/test/tree/main/lab%20js" target="_blank" class="btn btn-outline-dark btn-sm rounded-pill">🔗 Link</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Learning Journey -->
+<!-- 🔹 Courses / Training / Internship Toggle -->
+<section id="learning" class="p-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">My Learning Journey</h2>
+
+    <div class="d-flex justify-content-center gap-3 flex-wrap">
+      <!-- Courses -->
+      <div>
+        <input type="checkbox" class="btn-check" id="courses-btn" autocomplete="off" data-bs-toggle="collapse" data-bs-target="#courses">
+        <label class="btn btn-outline-primary" for="courses-btn">📘 Courses</label>
+
+        <div id="courses" class="collapse mt-3">
+          <div class="card shadow-sm mx-auto" style="max-width: 500px;">
+            <div class="card-body">
+              <h5 class="card-title">📡 CCNA (Part 1, 2, 3)</h5>
+              <p class="card-text">Networking fundamentals, routing, switching, security, and automation basics.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Training -->
+      <div>
+        <input type="checkbox" class="btn-check" id="training-btn" autocomplete="off" data-bs-toggle="collapse" data-bs-target="#training">
+        <label class="btn btn-outline-primary" for="training-btn">🛡 Training</label>
+
+        <div id="training" class="collapse mt-3">
+          <div class="row justify-content-center">
+            <div class="col-md-5 mb-3">
+              <div class="card shadow-sm h-100">
+                <div class="card-body">
+                  <h5 class="card-title">🛡 ITI Cybersecurity</h5>
+                  <p class="card-text">Practical training in cybersecurity fundamentals, ethical hacking, and network defense.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-5 mb-3">
+              <div class="card shadow-sm h-100">
+                <div class="card-body">
+                  <h5 class="card-title">💻 ITI Frontend Development</h5>
+                  <p class="card-text">Training in HTML, CSS, and JavaScript for building responsive web applications.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Internship -->
+      <div>
+        <input type="checkbox" class="btn-check" id="internship-btn" autocomplete="off" data-bs-toggle="collapse" data-bs-target="#internship">
+        <label class="btn btn-outline-primary" for="internship-btn">🏦 Internship</label>
+
+        <div id="internship" class="collapse mt-3">
+          <div class="card shadow-sm mx-auto" style="max-width: 500px;">
+            <div class="card-body">
+              <h5 class="card-title">🏦 CIB Bank</h5>
+              <p class="card-text">Professional internship focusing on real-world IT and cybersecurity practices in banking.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Contact -->
+<section id="contact" class="container text-center py-5">
+  <h2 class="mb-4">Contact Me</h2>
+  <div class="d-flex justify-content-center gap-4">
+    <a href="https://github.com/doniawalid347" target="_blank" class="text-dark fs-2"><i class="bi bi-github"></i></a>
+    <a href="https://www.linkedin.com/in/donia-walid-5847a82b6/" target="_blank" class="text-primary fs-2"><i class="bi bi-linkedin"></i></a>
+  </div>
+</section>
+
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  
+ 
+  
+ 
+<script src="main.js"></script>
+
+
+
+</body>
+</html>
